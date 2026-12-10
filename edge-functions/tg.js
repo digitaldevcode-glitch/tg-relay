@@ -30,4 +30,4 @@ export default async (request) => {
   }
 };
 
-export const config = { path: ["/bot/*", "/file/*"] };
+export const config = { path: "/*" };
